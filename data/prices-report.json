@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T00:21:58.930Z",
+ "updated": "2026-11-30T13:49:08.220Z",
  "st": {
-  "ok": 1075,
-  "total": 1155,
+  "ok": 1076,
+  "total": 1156,
   "unresolved": [
    "Grand Theft Auto: The Trilogy – The Definitive Edition",
    "Final Fantasy Pixel Remaster (I–VI)",
@@ -63,7 +63,7 @@
  "ps": {
   "ok": 518,
   "total": 552,
-  "novosIds": 2,
+  "novosIds": 3,
   "errors": 0,
   "via": "páginas oficiais",
   "miss": [
@@ -104,8 +104,8 @@
   ]
  },
  "xb": {
-  "ok": 781,
-  "total": 796,
+  "ok": 782,
+  "total": 797,
   "errors": 0,
   "miss": [
    "Sea of Thieves",
@@ -141,7 +141,7 @@
   "miss": []
  },
  "ap": {
-  "ok": 24,
+  "ok": 23,
   "total": 38,
   "errors": 0,
   "miss": [
@@ -156,6 +156,7 @@
    "Resident Evil 7: Biohazard (grátis para baixar, desbloqueio dentro do app)",
    "Grand Theft Auto: Liberty City Stories",
    "Final Fantasy Pixel Remaster (I–VI)",
+   "Final Fantasy VII Ever Crisis",
    "Final Fantasy IX",
    "Free Fire",
    "Slay the Spire"
