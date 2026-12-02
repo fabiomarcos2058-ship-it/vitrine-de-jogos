@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T05:49:46.147Z",
+ "updated": "2026-12-02T02:43:49.020Z",
  "st": {
-  "ok": 1082,
-  "total": 1162,
+  "ok": 1084,
+  "total": 1164,
   "unresolved": [
    "Grand Theft Auto: The Trilogy – The Definitive Edition",
    "Final Fantasy Pixel Remaster (I–VI)",
@@ -61,13 +61,53 @@
   ]
  },
  "ps": {
-  "ok": 518,
-  "skipped": true,
-  "via": "última leitura"
+  "ok": 517,
+  "total": 553,
+  "novosIds": 0,
+  "errors": 0,
+  "via": "páginas oficiais",
+  "miss": [
+   "Ghost of Yōtei",
+   "Avowed",
+   "Clair Obscur: Expedition 33",
+   "Yakuza 0",
+   "Call of Duty: Black Ops 6",
+   "EA Sports FC 27",
+   "EA Sports FC 26",
+   "Hollow Knight",
+   "Dragon Ball: The Breakers",
+   "Resident Evil Revelations 2",
+   "Umbrella Corps",
+   "Grand Theft Auto: The Trilogy – The Definitive Edition",
+   "Grand Theft Auto Online",
+   "Final Fantasy Pixel Remaster (I–VI)",
+   "Final Fantasy VII",
+   "Call of Duty: Black Ops 7",
+   "Terraria",
+   "Hotline Miami",
+   "Control",
+   "Remnant II",
+   "RimWorld",
+   "Sid Meier's Civilization VII",
+   "NieR Replicant ver.1.22474487139...",
+   "Dragon Quest XI S",
+   "Rainbow Six Siege X",
+   "Overwatch 2",
+   "Path of Exile 2",
+   "F1 25",
+   "Bloons TD 6",
+   "Rise of the Ronin",
+   "Marvel's Guardians of the Galaxy",
+   "Fall Guys",
+   "Don't Starve Together",
+   "Exo One",
+   "Deep Rock Galactic: Survivor",
+   "The Elder Scrolls V: Skyrim VR"
+  ]
  },
  "xb": {
-  "ok": 785,
-  "total": 800,
+  "ok": 786,
+  "total": 801,
   "errors": 0,
   "miss": [
    "Sea of Thieves",
@@ -88,7 +128,7 @@
   ]
  },
  "ep": {
-  "ok": 27,
+  "ok": 23,
   "total": 109,
   "ofertasNaVitrine": 244,
   "via": "vitrine pública da Epic"
