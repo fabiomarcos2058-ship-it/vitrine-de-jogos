@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T02:43:49.020Z",
+ "updated": "2026-12-03T02:26:47.279Z",
  "st": {
-  "ok": 1084,
-  "total": 1164,
+  "ok": 1089,
+  "total": 1169,
   "unresolved": [
    "Grand Theft Auto: The Trilogy – The Definitive Edition",
    "Final Fantasy Pixel Remaster (I–VI)",
@@ -61,8 +61,8 @@
   ]
  },
  "ps": {
-  "ok": 517,
-  "total": 553,
+  "ok": 518,
+  "total": 554,
   "novosIds": 0,
   "errors": 0,
   "via": "páginas oficiais",
@@ -106,8 +106,8 @@
   ]
  },
  "xb": {
-  "ok": 786,
-  "total": 801,
+  "ok": 788,
+  "total": 803,
   "errors": 0,
   "miss": [
    "Sea of Thieves",
@@ -128,9 +128,9 @@
   ]
  },
  "ep": {
-  "ok": 23,
+  "ok": 25,
   "total": 109,
-  "ofertasNaVitrine": 244,
+  "ofertasNaVitrine": 250,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
