@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:37:48.707Z",
+ "updated": "2026-12-12T14:51:41.131Z",
  "st": {
   "ok": 1089,
   "total": 1169,
@@ -61,9 +61,45 @@
   ]
  },
  "ps": {
-  "ok": 519,
-  "skipped": true,
-  "via": "última leitura"
+  "ok": 522,
+  "total": 554,
+  "novosIds": 7,
+  "errors": 0,
+  "via": "páginas oficiais",
+  "miss": [
+   "Ghost of Yōtei",
+   "Avowed",
+   "Clair Obscur: Expedition 33",
+   "Yakuza 0",
+   "Call of Duty: Black Ops 6",
+   "EA Sports FC 27",
+   "EA Sports FC 26",
+   "Hollow Knight",
+   "Dragon Ball: The Breakers",
+   "Resident Evil Revelations 2",
+   "Umbrella Corps",
+   "Grand Theft Auto: The Trilogy – The Definitive Edition",
+   "Grand Theft Auto Online",
+   "Final Fantasy Pixel Remaster (I–VI)",
+   "Call of Duty: Black Ops 7",
+   "Terraria",
+   "Hotline Miami",
+   "Control",
+   "Remnant II",
+   "RimWorld",
+   "Sid Meier's Civilization VII",
+   "NieR Replicant ver.1.22474487139...",
+   "Dragon Quest XI S",
+   "Rainbow Six Siege X",
+   "Overwatch 2",
+   "F1 25",
+   "Bloons TD 6",
+   "Rise of the Ronin",
+   "Marvel's Guardians of the Galaxy",
+   "Fall Guys",
+   "Don't Starve Together",
+   "Exo One"
+  ]
  },
  "xb": {
   "ok": 788,
@@ -88,9 +124,9 @@
   ]
  },
  "ep": {
-  "ok": 28,
+  "ok": 32,
   "total": 109,
-  "ofertasNaVitrine": 244,
+  "ofertasNaVitrine": 247,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
