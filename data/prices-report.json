@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T14:16:50.482Z",
+ "updated": "2026-12-14T16:43:56.452Z",
  "st": {
-  "ok": 1089,
-  "total": 1169,
+  "ok": 1094,
+  "total": 1173,
   "unresolved": [
    "Grand Theft Auto: The Trilogy – The Definitive Edition",
    "Final Fantasy Pixel Remaster (I–VI)",
@@ -11,7 +11,6 @@
   "missing": [
    "j-halo-infinite",
    "j-dissidia-final-fantasy-nt",
-   "j-path-of-exile-2",
    "j-dota-2",
    "j-war-thunder",
    "j-limbus-company",
@@ -48,7 +47,8 @@
    "j-stumble-guys",
    "j-world-of-warships",
    "j-marvel-snap",
-   "j-old-school-runescape"
+   "j-old-school-runescape",
+   "j-arknights-endfield"
   ],
   "disagree": [
    "Ghost of Tsushima: busca=3929730 \"Ghost of Tsushima: Legends (Unlock)\" lista=2215430",
@@ -61,9 +61,9 @@
   ]
  },
  "ps": {
-  "ok": 522,
-  "total": 554,
-  "novosIds": 2,
+  "ok": 526,
+  "total": 558,
+  "novosIds": 3,
   "errors": 0,
   "via": "páginas oficiais",
   "miss": [
@@ -102,8 +102,8 @@
   ]
  },
  "xb": {
-  "ok": 788,
-  "total": 803,
+  "ok": 791,
+  "total": 806,
   "errors": 0,
   "miss": [
    "Sea of Thieves",
@@ -126,7 +126,7 @@
  "ep": {
   "ok": 31,
   "total": 109,
-  "ofertasNaVitrine": 249,
+  "ofertasNaVitrine": 250,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
