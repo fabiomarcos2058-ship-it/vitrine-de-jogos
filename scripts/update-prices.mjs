@@ -289,7 +289,7 @@ async function playstationWeb() {
     const url = `https://store.playstation.com/pt-br/product/${id}`;
     const html = await (await get(url, {}, 2)).text();
     const name = psClean((html.match(/<title>([^<]+)<\/title>/) || [])[1] || "");
-    const prices = psPricesFromProduct(html).filter(p => !p.isTiedToSubscription && !(p.serviceBranding || []).some(x => /PLUS|EA_ACCESS|UBISOFT|GAME_?PASS/i.test(x)) && (p.isFree || p.basePriceValue > 0));
+    const prices = psPricesFromProduct(html).filter(p => !p.isTiedToSubscription && !(p.serviceBranding || []).some(x => /PLUS|EA_ACCESS|UBISOFT|GAME_?PASS/i.test(x)) && !/avalia|trial|teste|demo/i.test(p.displayUpsellText || "") && (p.isFree || p.basePriceValue > 0));
     return { url, name, pr: prices[0] || null };
   }
   for (const g of list) {
