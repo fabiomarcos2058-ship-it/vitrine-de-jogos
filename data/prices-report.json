@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:43:56.452Z",
+ "updated": "2026-12-15T12:02:09.480Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -63,7 +63,7 @@
  "ps": {
   "ok": 526,
   "total": 558,
-  "novosIds": 3,
+  "novosIds": 2,
   "errors": 0,
   "via": "páginas oficiais",
   "miss": [
@@ -124,9 +124,9 @@
   ]
  },
  "ep": {
-  "ok": 31,
+  "ok": 32,
   "total": 109,
-  "ofertasNaVitrine": 250,
+  "ofertasNaVitrine": 256,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
