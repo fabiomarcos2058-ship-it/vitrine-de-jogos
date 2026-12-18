@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:43:58.901Z",
+ "updated": "2026-12-18T22:03:19.963Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -107,7 +107,7 @@
   "miss": []
  },
  "ap": {
-  "ok": 25,
+  "ok": 24,
   "total": 38,
   "errors": 0,
   "miss": [
@@ -123,6 +123,7 @@
    "Final Fantasy Pixel Remaster (I–VI)",
    "Final Fantasy VII Ever Crisis",
    "Final Fantasy IX",
+   "Dead Cells",
    "Slay the Spire"
   ]
  }
