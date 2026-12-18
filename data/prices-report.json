@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:42:24.200Z",
+ "updated": "2026-12-18T17:43:58.901Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -66,9 +66,9 @@
   "via": "última leitura"
  },
  "xb": {
-  "ok": 791,
+  "ok": 787,
   "total": 806,
-  "errors": 0,
+  "errors": 4,
   "miss": [
    "Sea of Thieves",
    "Grand Theft Auto V",
@@ -84,13 +84,17 @@
    "Overwatch 2",
    "Persona 5 Strikers",
    "Marvel's Guardians of the Galaxy",
+   "Life is Strange Remastered (HTTP 500)",
+   "Life is Strange: Reunion (HTTP 500)",
+   "Life is Strange 2 (HTTP 500)",
+   "Life is Strange: True Colors (HTTP 500)",
    "Untitled Goose Game"
   ]
  },
  "ep": {
-  "ok": 32,
+  "ok": 30,
   "total": 109,
-  "ofertasNaVitrine": 260,
+  "ofertasNaVitrine": 259,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
@@ -103,7 +107,7 @@
   "miss": []
  },
  "ap": {
-  "ok": 24,
+  "ok": 25,
   "total": 38,
   "errors": 0,
   "miss": [
@@ -119,7 +123,6 @@
    "Final Fantasy Pixel Remaster (I–VI)",
    "Final Fantasy VII Ever Crisis",
    "Final Fantasy IX",
-   "Dead Cells",
    "Slay the Spire"
   ]
  }
