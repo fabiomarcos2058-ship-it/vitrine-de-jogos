@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:08:06.620Z",
+ "updated": "2026-12-19T23:54:05.995Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -66,9 +66,9 @@
   "via": "última leitura"
  },
  "xb": {
-  "ok": 790,
+  "ok": 791,
   "total": 806,
-  "errors": 1,
+  "errors": 0,
   "miss": [
    "Sea of Thieves",
    "Grand Theft Auto V",
@@ -84,7 +84,6 @@
    "Overwatch 2",
    "Persona 5 Strikers",
    "Marvel's Guardians of the Galaxy",
-   "Life is Strange Remastered (HTTP 500)",
    "Untitled Goose Game"
   ]
  },
@@ -111,7 +110,7 @@
    "Resident Evil 4 (grátis para baixar, desbloqueio dentro do app)",
    "Resident Evil Village (grátis para baixar, desbloqueio dentro do app)",
    "Resident Evil 2 (grátis para baixar, desbloqueio dentro do app)",
-   "Assassin's Creed Shadows (grátis para baixar, desbloqueio dentro do app)",
+   "Assassin's Creed Shadows",
    "Prince of Persia: The Lost Crown (grátis para baixar, desbloqueio dentro do app)",
    "Dragon Ball Legends",
    "Resident Evil 3 (grátis para baixar, desbloqueio dentro do app)",
