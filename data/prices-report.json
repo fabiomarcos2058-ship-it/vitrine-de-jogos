@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:55:34.794Z",
+ "updated": "2026-12-27T05:52:02.596Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -90,7 +90,7 @@
  "ep": {
   "ok": 29,
   "total": 109,
-  "ofertasNaVitrine": 241,
+  "ofertasNaVitrine": 243,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
@@ -103,7 +103,7 @@
   "miss": []
  },
  "ap": {
-  "ok": 24,
+  "ok": 25,
   "total": 38,
   "errors": 0,
   "miss": [
@@ -119,7 +119,6 @@
    "Final Fantasy Pixel Remaster (I–VI)",
    "Final Fantasy VII Ever Crisis",
    "Final Fantasy IX",
-   "Dead Cells",
    "Slay the Spire"
   ]
  }
