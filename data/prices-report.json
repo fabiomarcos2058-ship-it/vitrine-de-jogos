@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:39:31.409Z",
+ "updated": "2026-12-28T22:32:55.583Z",
  "st": {
   "ok": 1094,
   "total": 1173,
@@ -88,9 +88,9 @@
   ]
  },
  "ep": {
-  "ok": 30,
+  "ok": 29,
   "total": 109,
-  "ofertasNaVitrine": 243,
+  "ofertasNaVitrine": 244,
   "via": "vitrine pública da Epic"
  },
  "epFree": {
